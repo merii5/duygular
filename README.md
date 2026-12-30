@@ -13,9 +13,9 @@ Simülasyon bir eğitim aracıdır; engellilik deneyimlerinin tümünü veya her
 
 ## Canlı bağlantı
 
-**GitHub Pages adresi:** [https://merii5.github.io/duygular/](https://merii5.github.io/duygular/)
+**Canlı uygulama (Cloudflare Workers):** [https://duygular.ashilalkuzu.workers.dev/](https://duygular.ashilalkuzu.workers.dev/)
 
-Yayın durumu: [GitHub Actions](https://github.com/merii5/duygular/actions). Final tesliminden önce sayfanın açıldığını ve ana işlevin çalıştığını doğrulayın.
+Canlı tarayıcıda açılış, Can'ın market deneyimi, yazılı iletişim, yanlış ürün etiketi geri bildirimi ve sepete doğru ürün eklenmesi doğrulandı. [GitHub kaynak kod deposu](https://github.com/merii5/duygular). Alternatif GitHub Pages yayınının durumu [GitHub Actions](https://github.com/merii5/duygular/actions) üzerinden izlenebilir.
 
 **Deneme hesabı:** Gerekmez. Kullanıcı kaydı veya şifre yoktur.
 
@@ -34,7 +34,7 @@ Yayın durumu: [GitHub Actions](https://github.com/merii5/duygular/actions). Fin
 ## Çalıştırma ve yayınlama
 
 - **Yerel deneme:** ZIP'i çıkar ve `DUYGULAR_Tek_Dosya.html` dosyasını modern bir tarayıcıda aç. Görseller, kod ve müzik dosyanın içine gömülüdür.
-- **Yayın:** Kaynak dosyalarının tamamı (özellikle `index.html`, CSS, JS ve `assets/`) depo kökünde olmalıdır. Ayrıntılı adımlar: [YAYINLAMA.md](YAYINLAMA.md). Modül tabanlı `index.html`, statik HTTP sunucusunda çalışır (çift tıklama için tek dosya sürümünü kullan).
+- **Yayın:** Cloudflare Workers üzerinde bağımsız tek dosya HTML sürümü `index.html` olarak yayımlandı. Modüler kaynakların tamamı GitHub depo kökündedir. Alternatif GitHub Pages yayınlama adımları: [YAYINLAMA.md](YAYINLAMA.md). Modül tabanlı `index.html`, statik HTTP sunucusunda çalışır (çift tıklama için tek dosya sürümünü kullan).
 
 ## Teknik yapı
 
