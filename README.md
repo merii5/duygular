@@ -13,7 +13,9 @@ Simülasyon bir eğitim aracıdır; engellilik deneyimlerinin tümünü veya her
 
 ## Canlı bağlantı
 
-**Henüz yayımlanmadı.** Final tesliminden önce GitHub Pages üzerinden yayımlanan çalışan URL bu satıra eklenmelidir. Canlı bağlantı, öğretmenin tarayıcıdan doğrudan açabileceği şekilde test edilmelidir.
+**GitHub Pages adresi:** [https://merii5.github.io/duygular/](https://merii5.github.io/duygular/)
+
+Yayın durumu: [GitHub Actions](https://github.com/merii5/duygular/actions). Final tesliminden önce sayfanın açıldığını ve ana işlevin çalıştığını doğrulayın.
 
 **Deneme hesabı:** Gerekmez. Kullanıcı kaydı veya şifre yoktur.
 
